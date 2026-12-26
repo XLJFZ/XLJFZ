@@ -1,7 +1,7 @@
-<a href="https://xljfz.github.io/"><picture>
+<p><a href="https://xljfz.github.io/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark-cover.svg">
   <img width="100%" alt="XLJFZ · HCI, Graphics and Photography · View portfolio" src="assets/light-cover.svg">
-</picture></a>
+</picture></a></p>
 
 <p align="center">
   <a href="https://xljfz.github.io/">Photography</a> &nbsp; / &nbsp;
