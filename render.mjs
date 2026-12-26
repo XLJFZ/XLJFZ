@@ -6,9 +6,8 @@ if(weeks.length!==16||days.length<106||days.some(d=>!Number.isInteger(d.contribu
 const sum=days.reduce((n,d)=>n+d.contributionCount,0);
 const label=d=>new Date(d.date+"T00:00Z").toLocaleDateString("en-US",{timeZone:"UTC",month:"short",day:"numeric"});
 for(const dark of [false,true]){
- const ink="#fff", muted="#c2eaff";
+ const ink=dark?"#f0f6fc":"#1f2328", muted=dark?"#b6c2cf":"#59636e";
  const parts=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 455" width="920" height="455">'];
- parts.push(`<defs><clipPath id="c"><rect width="920" height="455" rx="16"/></clipPath></defs><g clip-path="url(#c)"><image href="data:image/jpeg;base64,${fs.readFileSync('assets/pingtan.jpg').toString('base64')}" width="920" height="455" preserveAspectRatio="xMidYMid slice"/><rect width="920" height="455" fill="#00142e" opacity=".54"/></g>`);
  function text(x,y,t,size=23,color=muted,anchor="start"){
  parts.push(`<text x="${x}" y="${y}" fill="${color}" font-size="${size}" font-family="Arial,sans-serif" text-anchor="${anchor}">${t}</text>`)}
  text(24,44,"CONTRIBUTIONS",22,ink);
@@ -24,7 +23,6 @@ for(const dark of [false,true]){
  parts.push(`<path transform="translate(0 -${h})" fill="${n?a[0]:a[3]}" stroke="${n?ink:"none"}" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>`);
  }
  text(24,428,days.filter(d=>d.contributionCount).length+" active days");
- parts.push(`<text x="894" y="428" text-anchor="end" font-family="Arial,sans-serif" font-size="18.4" letter-spacing="1.84" font-weight="600" fill="white" stroke="#071425" stroke-opacity=".5" stroke-width="1.84" paint-order="stroke">PINGTAN</text>`);
  parts.push("</svg>");
  fs.writeFileSync(dark?"assets/dark.svg":"assets/light.svg",parts.join("\n"));
 }
