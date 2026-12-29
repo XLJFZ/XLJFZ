@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 455" width="920" height="455">
 <text x="24" y="44" fill="#1f2328" font-size="22" font-family="Arial,sans-serif" text-anchor="start">CONTRIBUTIONS</text>
-<text x="24" y="93" fill="#1f2328" font-size="46" font-family="Arial,sans-serif" text-anchor="start">976</text>
-<text x="894" y="44" fill="#59636e" font-size="22" font-family="Arial,sans-serif" text-anchor="end">Sep 13 – Dec 27  /  16 weeks</text>
+<text x="24" y="93" fill="#1f2328" font-size="46" font-family="Arial,sans-serif" text-anchor="start">1014</text>
+<text x="894" y="44" fill="#59636e" font-size="22" font-family="Arial,sans-serif" text-anchor="end">Sep 13 – Dec 29  /  16 weeks</text>
 <g transform="translate(284 166)"><title>2026-09-13 · 0</title>
 <path transform="translate(0 -0)" fill="#16365d" stroke="none" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
 <g transform="translate(247 178)"><title>2026-09-14 · 0</title>
@@ -259,20 +259,26 @@
 <g transform="translate(728 358)"><title>2026-12-22 · 33</title>
 <path fill="#ffb48e" d="M-35 0l35 11.5v-90l-35 -11.5Z"/><path fill="#c66b5c" d="M35 0L0 11.5v-90l35 -11.5Z"/>
 <path transform="translate(0 -90)" fill="#ffe1bd" stroke="#1f2328" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
-<g transform="translate(691 370)"><title>2026-12-23 · 31</title>
-<path fill="#ffb48e" d="M-35 0l35 11.5v-88l-35 -11.5Z"/><path fill="#c66b5c" d="M35 0L0 11.5v-88l35 -11.5Z"/>
-<path transform="translate(0 -88)" fill="#ffe1bd" stroke="#1f2328" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
-<g transform="translate(654 382)"><title>2026-12-24 · 27</title>
-<path fill="#92cef6" d="M-35 0l35 11.5v-85l-35 -11.5Z"/><path fill="#426aa0" d="M35 0L0 11.5v-85l35 -11.5Z"/>
-<path transform="translate(0 -85)" fill="#e1f6ff" stroke="#1f2328" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
-<g transform="translate(617 394)"><title>2026-12-25 · 12</title>
-<path fill="#92cef6" d="M-35 0l35 11.5v-67l-35 -11.5Z"/><path fill="#426aa0" d="M35 0L0 11.5v-67l35 -11.5Z"/>
-<path transform="translate(0 -67)" fill="#e1f6ff" stroke="#1f2328" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
-<g transform="translate(580 406)"><title>2026-12-26 · 12</title>
-<path fill="#92cef6" d="M-35 0l35 11.5v-67l-35 -11.5Z"/><path fill="#426aa0" d="M35 0L0 11.5v-67l35 -11.5Z"/>
-<path transform="translate(0 -67)" fill="#e1f6ff" stroke="#1f2328" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
-<g transform="translate(839 346)"><title>2026-12-27 · 8</title>
-<path fill="#92cef6" d="M-35 0l35 11.5v-58l-35 -11.5Z"/><path fill="#426aa0" d="M35 0L0 11.5v-58l35 -11.5Z"/>
-<path transform="translate(0 -58)" fill="#e1f6ff" stroke="#1f2328" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
-<text x="24" y="428" fill="#59636e" font-size="23" font-family="Arial,sans-serif" text-anchor="start">60 active days</text>
+<g transform="translate(691 370)"><title>2026-12-23 · 34</title>
+<path fill="#ffb48e" d="M-35 0l35 11.5v-90l-35 -11.5Z"/><path fill="#c66b5c" d="M35 0L0 11.5v-90l35 -11.5Z"/>
+<path transform="translate(0 -90)" fill="#ffe1bd" stroke="#1f2328" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
+<g transform="translate(654 382)"><title>2026-12-24 · 34</title>
+<path fill="#ffb48e" d="M-35 0l35 11.5v-90l-35 -11.5Z"/><path fill="#c66b5c" d="M35 0L0 11.5v-90l35 -11.5Z"/>
+<path transform="translate(0 -90)" fill="#ffe1bd" stroke="#1f2328" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
+<g transform="translate(617 394)"><title>2026-12-25 · 13</title>
+<path fill="#92cef6" d="M-35 0l35 11.5v-68l-35 -11.5Z"/><path fill="#426aa0" d="M35 0L0 11.5v-68l35 -11.5Z"/>
+<path transform="translate(0 -68)" fill="#e1f6ff" stroke="#1f2328" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
+<g transform="translate(580 406)"><title>2026-12-26 · 16</title>
+<path fill="#92cef6" d="M-35 0l35 11.5v-73l-35 -11.5Z"/><path fill="#426aa0" d="M35 0L0 11.5v-73l35 -11.5Z"/>
+<path transform="translate(0 -73)" fill="#e1f6ff" stroke="#1f2328" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
+<g transform="translate(839 346)"><title>2026-12-27 · 16</title>
+<path fill="#92cef6" d="M-35 0l35 11.5v-73l-35 -11.5Z"/><path fill="#426aa0" d="M35 0L0 11.5v-73l35 -11.5Z"/>
+<path transform="translate(0 -73)" fill="#e1f6ff" stroke="#1f2328" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
+<g transform="translate(802 358)"><title>2026-12-28 · 4</title>
+<path fill="#92cef6" d="M-35 0l35 11.5v-44l-35 -11.5Z"/><path fill="#426aa0" d="M35 0L0 11.5v-44l35 -11.5Z"/>
+<path transform="translate(0 -44)" fill="#e1f6ff" stroke="#1f2328" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
+<g transform="translate(765 370)"><title>2026-12-29 · 11</title>
+<path fill="#92cef6" d="M-35 0l35 11.5v-65l-35 -11.5Z"/><path fill="#426aa0" d="M35 0L0 11.5v-65l35 -11.5Z"/>
+<path transform="translate(0 -65)" fill="#e1f6ff" stroke="#1f2328" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
+<text x="24" y="428" fill="#59636e" font-size="23" font-family="Arial,sans-serif" text-anchor="start">62 active days</text>
 </svg>
