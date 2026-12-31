@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 455" width="920" height="455">
 <text x="24" y="44" fill="#f0f6fc" font-size="22" font-family="Arial,sans-serif" text-anchor="start">CONTRIBUTIONS</text>
 <text x="24" y="93" fill="#f0f6fc" font-size="46" font-family="Arial,sans-serif" text-anchor="start">1046</text>
-<text x="894" y="44" fill="#b6c2cf" font-size="22" font-family="Arial,sans-serif" text-anchor="end">Sep 13 – Dec 30  /  16 weeks</text>
+<text x="894" y="44" fill="#b6c2cf" font-size="22" font-family="Arial,sans-serif" text-anchor="end">Sep 13 – Dec 31  /  16 weeks</text>
 <g transform="translate(284 166)"><title>2026-09-13 · 0</title>
 <path transform="translate(0 -0)" fill="#103154" stroke="none" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
 <g transform="translate(247 178)"><title>2026-09-14 · 0</title>
@@ -283,5 +283,7 @@
 <g transform="translate(728 382)"><title>2026-12-30 · 7</title>
 <path fill="#51c9e9" d="M-35 0l35 11.5v-55l-35 -11.5Z"/><path fill="#1d6799" d="M35 0L0 11.5v-55l35 -11.5Z"/>
 <path transform="translate(0 -55)" fill="#c5fcff" stroke="#f0f6fc" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
+<g transform="translate(691 394)"><title>2026-12-31 · 0</title>
+<path transform="translate(0 -0)" fill="#103154" stroke="none" stroke-opacity=".25" d="M-35 0L0 -11.5 35 0 0 11.5Z"/></g>
 <text x="24" y="428" fill="#b6c2cf" font-size="23" font-family="Arial,sans-serif" text-anchor="start">63 active days</text>
 </svg>
